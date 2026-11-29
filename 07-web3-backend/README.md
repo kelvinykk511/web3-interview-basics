@@ -113,3 +113,7 @@
 - [Ink：Kraken 嘅 OP Stack L2，對 CEX 上架／充提](ink-op-stack-cex-deposit.md)
 - [EIP-7825：單筆交易 gas 上限對 CEX 批量出金／歸集](eip7825-tx-gas-limit-cap-cex.md)
 - [World Chain：對 CEX 上架／充提](world-chain-cex-deposit.md)
+- [EIP-7594 PeerDAS：對 CEX 節點／L2 blob 取數](eip7594-peerdas-cex.md)
+- [History expiry：對 CEX 歸檔／對帳／索引](history-expiry-archive-indexer-cex.md)
+- [EIP-7934：區塊 RLP 大小上限對 CEX 出金／節點／掃鏈](eip7934-block-rlp-size-cap-cex.md)
+- [Unichain：Uniswap 嘅 OP Stack L2，對 CEX 上架／充提](unichain-cex-deposit.md)
