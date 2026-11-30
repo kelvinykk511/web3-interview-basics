@@ -117,3 +117,5 @@
 - [History expiry：對 CEX 歸檔／對帳／索引](history-expiry-archive-indexer-cex.md)
 - [EIP-7934：區塊 RLP 大小上限對 CEX 出金／節點／掃鏈](eip7934-block-rlp-size-cap-cex.md)
 - [Unichain：Uniswap 嘅 OP Stack L2，對 CEX 上架／充提](unichain-cex-deposit.md)
+- [EIP-7623：calldata 成本地板對 CEX 出金／L2 報價](eip7623-calldata-cost-floor-cex.md)
+- [Soneium：Sony 嘅 OP Stack L2，對 CEX 上架／充提](soneium-cex-deposit.md)
