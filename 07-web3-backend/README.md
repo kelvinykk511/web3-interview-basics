@@ -119,3 +119,5 @@
 - [Unichain：Uniswap 嘅 OP Stack L2，對 CEX 上架／充提](unichain-cex-deposit.md)
 - [EIP-7623：calldata 成本地板對 CEX 出金／L2 報價](eip7623-calldata-cost-floor-cex.md)
 - [Soneium：Sony 嘅 OP Stack L2，對 CEX 上架／充提](soneium-cex-deposit.md)
+- [EIP-7935：預設區塊 gas limit 60M 對 CEX 出金／掃鏈／節點](eip7935-default-block-gas-limit-cex.md)
+- [Linea：Consensys 嘅 zkEVM L2，對 CEX 上架／充提](linea-cex-deposit.md)
