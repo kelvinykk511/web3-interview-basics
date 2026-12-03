@@ -121,3 +121,5 @@
 - [Soneium：Sony 嘅 OP Stack L2，對 CEX 上架／充提](soneium-cex-deposit.md)
 - [EIP-7935：預設區塊 gas limit 60M 對 CEX 出金／掃鏈／節點](eip7935-default-block-gas-limit-cex.md)
 - [Linea：Consensys 嘅 zkEVM L2，對 CEX 上架／充提](linea-cex-deposit.md)
+- [Scroll：zkEVM L2，對 CEX 上架／充提](scroll-cex-deposit.md)
+- [Abstract L2 永久關網：對 CEX 充提／庫存退出](abstract-l2-winddown-cex.md)
