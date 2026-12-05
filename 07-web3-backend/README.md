@@ -123,3 +123,6 @@
 - [Linea：Consensys 嘅 zkEVM L2，對 CEX 上架／充提](linea-cex-deposit.md)
 - [Scroll：zkEVM L2，對 CEX 上架／充提](scroll-cex-deposit.md)
 - [Abstract L2 永久關網：對 CEX 充提／庫存退出](abstract-l2-winddown-cex.md)
+- [EIP-2780：資源制 intrinsic gas 對 CEX ETH 出金](eip2780-resource-based-intrinsic-gas-cex.md)
+- [EIP-7976：提高 calldata 地板對 CEX 出金](eip7976-increase-calldata-floor-cex.md)
+- [ZKsync Era：ZK Stack 嘅 EraVM L2，對 CEX 上架／充提](zksync-era-cex-deposit.md)
