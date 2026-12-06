@@ -126,3 +126,5 @@
 - [EIP-2780：資源制 intrinsic gas 對 CEX ETH 出金](eip2780-resource-based-intrinsic-gas-cex.md)
 - [EIP-7976：提高 calldata 地板對 CEX 出金](eip7976-increase-calldata-floor-cex.md)
 - [ZKsync Era：ZK Stack 嘅 EraVM L2，對 CEX 上架／充提](zksync-era-cex-deposit.md)
+- [EIP-7778：區塊 gas 會計唔再扣 refund，對 CEX 出金納入／監察](eip7778-block-gas-accounting-refunds-cex.md)
+- [EIP-7981：Access list 按資料加收，對 CEX 帶 list 嘅出金／歸集](eip7981-increase-access-list-cost-cex.md)
