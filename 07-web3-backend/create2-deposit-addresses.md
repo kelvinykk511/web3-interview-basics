@@ -1,5 +1,7 @@
 # CREATE2／Factory 充值地址（CEX）
 
+> 更新（2026-12-07）：Glamsterdam 嘅 [EIP-7997](./eip7997-deterministic-factory-cex.md) 把已廣泛使用嘅 CREATE2 factory `0x4e59b44847b379578588920cA78FbF26c0B4956C` 寫成跨鏈要求。主網多數情況係 no-op；跨鏈同址唔等於同一用戶或同一份 code，CEX 自己嘅派址 factory 仍然用自己嘅 deployer／salt 規則。
+
 ## 人話（從你熟的 CEX）
 
 CEX 通常會畀每個用戶一個「專屬充值地址」（或一組）。鏈下你可以亂 assign 一條預先生成嘅地址；鏈上若果想 **同一套合約邏輯、可預測地址、遲啲先部署／掃事件**，成日會講 **CREATE2 + Factory**。

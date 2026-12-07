@@ -1,6 +1,8 @@
 # 冇交易都會加錢：ETH 嘅「非交易入帳」
 
 > 2026-11-04 warm-up。對帳發現充值地址餘額多咗，但掃 tx / logs / trace 都搵唔到來源？多數係呢幾種。
+>
+> 更新（2026-12-07）：Glamsterdam 嘅 [EIP-8246](./eip8246-selfdestruct-no-burn-cex.md) 會拿走同一筆交易內 `SELFDESTRUCT` 剩餘嘅燒 ETH 路徑；自毀後仍可能留下淨餘額帳戶，唔好把 code 空當成 ETH 已燒。非同一筆交易創建嘅合約，行為同 EIP-6780，呢篇既有要點仍然適用。主網日期未定。
 
 ## 人話
 CEX 掃充值通常睇：普通 tx 嘅 `to`、ERC-20 `Transfer` log、trace 入面嘅 internal call。
