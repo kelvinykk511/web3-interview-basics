@@ -130,3 +130,5 @@
 - [EIP-7981：Access list 按資料加收，對 CEX 帶 list 嘅出金／歸集](eip7981-increase-access-list-cost-cex.md)
 - [EIP-8246：移除 SELFDESTRUCT 燒 ETH，對 CEX 充值掃鏈／對帳](eip8246-selfdestruct-no-burn-cex.md)
 - [EIP-7997：確定性 CREATE2 Factory，對 CEX 跨鏈地址／上架／充值](eip7997-deterministic-factory-cex.md)
+- [EIP-7954：提高合約大小上限，對 CEX 部署／上架審核](eip7954-increase-max-contract-size-cex.md)
+- [EIP-7843：SLOTNUM opcode，對 CEX 節點／掃鏈對齊 slot](eip7843-slotnum-opcode-cex.md)
