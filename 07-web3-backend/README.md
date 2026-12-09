@@ -132,3 +132,5 @@
 - [EIP-7997：確定性 CREATE2 Factory，對 CEX 跨鏈地址／上架／充值](eip7997-deterministic-factory-cex.md)
 - [EIP-7954：提高合約大小上限，對 CEX 部署／上架審核](eip7954-increase-max-contract-size-cex.md)
 - [EIP-7843：SLOTNUM opcode，對 CEX 節點／掃鏈對齊 slot](eip7843-slotnum-opcode-cex.md)
+- [EIP-8045：排除已罰沒驗證者出塊，對 CEX 質押監控／proposer 名單](eip8045-exclude-slashed-proposers-cex.md)
+- [EIP-8061：提高退出與合併 churn，對 CEX 質押贖回／合併排期](eip8061-exit-consolidation-churn-cex.md)
