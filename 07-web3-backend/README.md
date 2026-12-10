@@ -134,3 +134,5 @@
 - [EIP-7843：SLOTNUM opcode，對 CEX 節點／掃鏈對齊 slot](eip7843-slotnum-opcode-cex.md)
 - [EIP-8045：排除已罰沒驗證者出塊，對 CEX 質押監控／proposer 名單](eip8045-exclude-slashed-proposers-cex.md)
 - [EIP-8061：提高退出與合併 churn，對 CEX 質押贖回／合併排期](eip8061-exit-consolidation-churn-cex.md)
+- [EIP-8024：向後兼容嘅 SWAPN／DUPN／EXCHANGE，對 CEX 合約錢包出金／上架 bytecode 審核](eip8024-swapn-dupn-exchange-cex.md)
+- [EIP-8282：Builder 執行請求，對 CEX builder 質押／託管資金鎖定風險](eip8282-builder-execution-requests-cex.md)
