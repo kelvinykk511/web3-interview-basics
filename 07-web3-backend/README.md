@@ -136,3 +136,5 @@
 - [EIP-8061：提高退出與合併 churn，對 CEX 質押贖回／合併排期](eip8061-exit-consolidation-churn-cex.md)
 - [EIP-8024：向後兼容嘅 SWAPN／DUPN／EXCHANGE，對 CEX 合約錢包出金／上架 bytecode 審核](eip8024-swapn-dupn-exchange-cex.md)
 - [EIP-8282：Builder 執行請求，對 CEX builder 質押／託管資金鎖定風險](eip8282-builder-execution-requests-cex.md)
+- [EIP-7975：eth/70 分頁攞區塊 receipts，對 CEX 節點同步／充值掃鏈](eip7975-eth70-partial-receipts-cex.md)
+- [EIP-8159：eth/71 交換 Block Access List，對 CEX 節點同步／BAL 入帳對帳](eip8159-eth71-bal-exchange-cex.md)
