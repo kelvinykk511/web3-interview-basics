@@ -138,3 +138,5 @@
 - [EIP-8282：Builder 執行請求，對 CEX builder 質押／託管資金鎖定風險](eip8282-builder-execution-requests-cex.md)
 - [EIP-7975：eth/70 分頁攞區塊 receipts，對 CEX 節點同步／充值掃鏈](eip7975-eth70-partial-receipts-cex.md)
 - [EIP-8159：eth/71 交換 Block Access List，對 CEX 節點同步／BAL 入帳對帳](eip8159-eth71-bal-exchange-cex.md)
+- [EIP-8070：eth/72 稀疏 blobpool，對 CEX L2 blob 節點／自建節點頻寬](eip8070-eth72-sparse-blobpool-cex.md)
+- [EIP-8189：snap/2 用 BAL 做狀態追趕，對 CEX 新節點同步／節點恢復](eip8189-snap2-bal-state-healing-cex.md)
