@@ -140,3 +140,5 @@
 - [EIP-8159：eth/71 交換 Block Access List，對 CEX 節點同步／BAL 入帳對帳](eip8159-eth71-bal-exchange-cex.md)
 - [EIP-8070：eth/72 稀疏 blobpool，對 CEX L2 blob 節點／自建節點頻寬](eip8070-eth72-sparse-blobpool-cex.md)
 - [EIP-8189：snap/2 用 BAL 做狀態追趕，對 CEX 新節點同步／節點恢復](eip8189-snap2-bal-state-healing-cex.md)
+- [EIP-8136：PeerDAS 資料欄位按 cell 差異廣播，對 CEX 共識節點／L2 blob 節點頻寬](eip8136-cell-level-deltas-cex.md)
+- [Mantle：原生幣係 MNT 嘅 OP Stack 系 L2，對 CEX 上架／充提](mantle-cex-deposit.md)
