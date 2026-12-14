@@ -142,3 +142,5 @@
 - [EIP-8189：snap/2 用 BAL 做狀態追趕，對 CEX 新節點同步／節點恢復](eip8189-snap2-bal-state-healing-cex.md)
 - [EIP-8136：PeerDAS 資料欄位按 cell 差異廣播，對 CEX 共識節點／L2 blob 節點頻寬](eip8136-cell-level-deltas-cex.md)
 - [Mantle：原生幣係 MNT 嘅 OP Stack 系 L2，對 CEX 上架／充提](mantle-cex-deposit.md)
+- [Abstract 關網前一日跟進：倒數目標時間、在途橋出、關網後對帳](abstract-shutdown-eve-followup-cex.md)
+- [Taiko：based rollup ＋ 預確認，對 CEX 上架／充提](taiko-cex-deposit.md)
