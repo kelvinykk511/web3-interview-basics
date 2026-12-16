@@ -144,3 +144,7 @@
 - [Mantle：原生幣係 MNT 嘅 OP Stack 系 L2，對 CEX 上架／充提](mantle-cex-deposit.md)
 - [Abstract 關網前一日跟進：倒數目標時間、在途橋出、關網後對帳](abstract-shutdown-eve-followup-cex.md)
 - [Taiko：based rollup ＋ 預確認，對 CEX 上架／充提](taiko-cex-deposit.md)
+- [Abstract 關網當日跟進：倒數目標改咗、鏈仲出緊塊](abstract-shutdown-day-followup-cex.md)
+- [Sonic：獨立 EVM L1，對 CEX 上架／充提](sonic-cex-deposit.md)
+- [Abstract 倒數過後跟進：進入 limited operational mode，鏈未停](abstract-limited-operational-mode-followup-cex.md)
+- [Berachain：獨立 EVM L1，PoL Next 之後嘅代幣模型，對 CEX 上架／充提](berachain-cex-deposit.md)
