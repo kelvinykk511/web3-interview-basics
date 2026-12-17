@@ -148,3 +148,5 @@
 - [Sonic：獨立 EVM L1，對 CEX 上架／充提](sonic-cex-deposit.md)
 - [Abstract 倒數過後跟進：進入 limited operational mode，鏈未停](abstract-limited-operational-mode-followup-cex.md)
 - [Berachain：獨立 EVM L1，PoL Next 之後嘅代幣模型，對 CEX 上架／充提](berachain-cex-deposit.md)
+- [OP Stack 存款交易（type 0x7E）：L1 橋入 L2 嘅 ETH 點樣入 CEX 帳](op-stack-deposit-tx-0x7e-cex.md)
+- [Avalanche C-Chain Helicon：Continuous Execution 令「已接受」唔等於「已執行」，對 CEX 充值掃鏈](avalanche-cchain-helicon-continuous-execution-cex.md)
