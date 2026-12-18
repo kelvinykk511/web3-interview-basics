@@ -150,3 +150,5 @@
 - [Berachain：獨立 EVM L1，PoL Next 之後嘅代幣模型，對 CEX 上架／充提](berachain-cex-deposit.md)
 - [OP Stack 存款交易（type 0x7E）：L1 橋入 L2 嘅 ETH 點樣入 CEX 帳](op-stack-deposit-tx-0x7e-cex.md)
 - [Avalanche C-Chain Helicon：Continuous Execution 令「已接受」唔等於「已執行」，對 CEX 充值掃鏈](avalanche-cchain-helicon-continuous-execution-cex.md)
+- [Sei：一個帳戶兩個地址（0x 同 sei1），SIP-03 之後 IBC 雙向關閉，對 CEX 充提](sei-dual-address-sip03-cex.md)
+- [Litecoin MWEB：隱私擴展塊同 HogEx，peg-out 充值可能唔喺普通交易入面](litecoin-mweb-hogex-pegout-cex.md)
