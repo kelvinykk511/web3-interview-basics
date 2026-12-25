@@ -152,3 +152,5 @@
 - [Avalanche C-Chain Helicon：Continuous Execution 令「已接受」唔等於「已執行」，對 CEX 充值掃鏈](avalanche-cchain-helicon-continuous-execution-cex.md)
 - [Sei：一個帳戶兩個地址（0x 同 sei1），SIP-03 之後 IBC 雙向關閉，對 CEX 充提](sei-dual-address-sip03-cex.md)
 - [Litecoin MWEB：隱私擴展塊同 HogEx，peg-out 充值可能唔喺普通交易入面](litecoin-mweb-hogex-pegout-cex.md)
+- [VeChainThor：VET／VTHO、多 clause、代付手續費，對 CEX 充提](vechain-multiclause-vtho-delegated-fee-cex.md)
+- [Conflux：Core Space 同 eSpace 地址同跨空間，對 CEX 充提](conflux-core-espace-cross-space-cex.md)
