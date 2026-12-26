@@ -154,3 +154,5 @@
 - [Litecoin MWEB：隱私擴展塊同 HogEx，peg-out 充值可能唔喺普通交易入面](litecoin-mweb-hogex-pegout-cex.md)
 - [VeChainThor：VET／VTHO、多 clause、代付手續費，對 CEX 充提](vechain-multiclause-vtho-delegated-fee-cex.md)
 - [Conflux：Core Space 同 eSpace 地址同跨空間，對 CEX 充提](conflux-core-espace-cross-space-cex.md)
+- [MultiversX：ESDT、MultiESDTNFTTransfer、SCR，對 CEX 充提](multiversx-esdt-scr-supernova-cex.md)
+- [Filecoin：地址寫法同內部轉帳，對 CEX 充提](filecoin-address-forms-internal-transfer-cex.md)
