@@ -156,3 +156,5 @@
 - [Conflux：Core Space 同 eSpace 地址同跨空間，對 CEX 充提](conflux-core-espace-cross-space-cex.md)
 - [MultiversX：ESDT、MultiESDTNFTTransfer、SCR，對 CEX 充提](multiversx-esdt-scr-supernova-cex.md)
 - [Filecoin：地址寫法同內部轉帳，對 CEX 充提](filecoin-address-forms-internal-transfer-cex.md)
+- [Injective：inj1 同 0x、原生 bank 轉帳、EVM hash 同 MTS，對 CEX 充提](injective-inj-evm-hash-mts-cex.md)
+- [Stacks：STX memo 同合約轉帳，對 CEX 充提](stacks-memo-contract-stx-transfer-cex.md)
