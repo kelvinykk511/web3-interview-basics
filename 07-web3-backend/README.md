@@ -158,3 +158,5 @@
 - [Filecoin：地址寫法同內部轉帳，對 CEX 充提](filecoin-address-forms-internal-transfer-cex.md)
 - [Injective：inj1 同 0x、原生 bank 轉帳、EVM hash 同 MTS，對 CEX 充提](injective-inj-evm-hash-mts-cex.md)
 - [Stacks：STX memo 同合約轉帳，對 CEX 充提](stacks-memo-contract-stx-transfer-cex.md)
+- [THORChain：memo 可以係協議指令，亦可以係普通轉帳備註，對 CEX 充提](thorchain-memo-rune-cex.md)
+- [Internet Computer：account identifier 同 principal／ICRC-1，對 CEX 充提](icp-account-identifier-icrc-cex.md)
