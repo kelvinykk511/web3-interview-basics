@@ -160,3 +160,5 @@
 - [Stacks：STX memo 同合約轉帳，對 CEX 充提](stacks-memo-contract-stx-transfer-cex.md)
 - [THORChain：memo 可以係協議指令，亦可以係普通轉帳備註，對 CEX 充提](thorchain-memo-rune-cex.md)
 - [Internet Computer：account identifier 同 principal／ICRC-1，對 CEX 充提](icp-account-identifier-icrc-cex.md)
+- [Harmony：one1 同 0x、兩個 shard、ONE 遷移 Ethereum ERC-20，對 CEX 充提](harmony-shards-one-migration-cex.md)
+- [Nervos CKB：Cell capacity、最少 61 CKB、找續，對 CEX 充提](nervos-ckb-cell-capacity-cex.md)
