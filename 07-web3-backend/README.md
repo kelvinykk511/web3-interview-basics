@@ -162,3 +162,5 @@
 - [Internet Computer：account identifier 同 principal／ICRC-1，對 CEX 充提](icp-account-identifier-icrc-cex.md)
 - [Harmony：one1 同 0x、兩個 shard、ONE 遷移 Ethereum ERC-20，對 CEX 充提](harmony-shards-one-migration-cex.md)
 - [Nervos CKB：Cell capacity、最少 61 CKB、找續，對 CEX 充提](nervos-ckb-cell-capacity-cex.md)
+- [Monero：公開鏈睇唔到收款人同金額，view key 同 subaddress，對 CEX 充值](monero-view-key-subaddress-cex.md)
+- [Vaulta（原 EOS）：帳戶名 + memo，A 同 eosio.token 的 EOS，對 CEX 充提](vaulta-eos-memo-token-contract-cex.md)
