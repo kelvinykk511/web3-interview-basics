@@ -164,3 +164,5 @@
 - [Nervos CKB：Cell capacity、最少 61 CKB、找續，對 CEX 充提](nervos-ckb-cell-capacity-cex.md)
 - [Monero：公開鏈睇唔到收款人同金額，view key 同 subaddress，對 CEX 充值](monero-view-key-subaddress-cex.md)
 - [Vaulta（原 EOS）：帳戶名 + memo，A 同 eosio.token 的 EOS，對 CEX 充提](vaulta-eos-memo-token-contract-cex.md)
+- [Neo N3：application log、失敗轉帳同領取 GAS，對 CEX 充值](neo-n3-application-log-gas-claim-cex.md)
+- [Theta：THETA 同 TFUEL 同一個地址、Send output 同 TFUEL 手續費，對 CEX 充提](theta-theta-tfuel-send-outputs-cex.md)
