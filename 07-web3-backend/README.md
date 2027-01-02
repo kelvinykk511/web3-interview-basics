@@ -166,3 +166,5 @@
 - [Vaulta（原 EOS）：帳戶名 + memo，A 同 eosio.token 的 EOS，對 CEX 充提](vaulta-eos-memo-token-contract-cex.md)
 - [Neo N3：application log、失敗轉帳同領取 GAS，對 CEX 充值](neo-n3-application-log-gas-claim-cex.md)
 - [Theta：THETA 同 TFUEL 同一個地址、Send output 同 TFUEL 手續費，對 CEX 充提](theta-theta-tfuel-send-outputs-cex.md)
+- [Zilliqa：ZIL 遷移 Ethereum ERC-20、claim 未開、decimals 12 變 18，對 CEX 充提](zilliqa-zil-ethereum-migration-cex.md)
+- [Kadena：20 條 chain、同一個 k: 帳戶、跨 chain continuation，對 CEX 充提](kadena-chainweb-chain-id-crosschain-cex.md)
